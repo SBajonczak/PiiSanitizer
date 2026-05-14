@@ -1,0 +1,27 @@
+{
+  "name": "pii-sanitizer",
+  "version": "0.1.0",
+  "description": "Configurable PII-safe logger for Node.js applications.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "example": "node examples/basic.js"
+  },
+  "keywords": [
+    "pii",
+    "logger",
+    "privacy",
+    "redaction",
+    "masking",
+    "nodejs"
+  ],
+  "author": "Sascha Bajonczak",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
